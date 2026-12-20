@@ -1,3 +1,93 @@
+<!-- TEKNOFEST-README-HEADER: v1 -->
+<a id="ust"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./docs/assets/banner-light.svg" />
+  <img alt="Teknofest Mavi Vatan Defense Research banner" src="./docs/assets/banner-dark.svg" width="100%" />
+</picture>
+
+<h1>Teknofest Mavi Vatan Defense Research</h1>
+
+<p><strong>TEKNOFEST 2026 için geliştirilen açık mühendislik projesi.</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/TEKNOFEST-2026-E30A17?style=for-the-badge&logo=rocket&logoColor=white" alt="TEKNOFEST 2026" />
+  <img src="https://img.shields.io/badge/README-TECHNICAL-0B192C?style=for-the-badge" alt="Technical README" />
+  <a href="https://github.com/bahattinyunus/teknofest-mavi-vatan-defense-research/commits/main"><img src="https://img.shields.io/github/last-commit/bahattinyunus/teknofest-mavi-vatan-defense-research?style=for-the-badge&color=06B6D4&label=SON%20COMMIT" alt="Son commit" /></a>
+</p>
+
+<p>
+  <a href="#proje-ozeti"><strong>Özet</strong></a> •
+  <a href="#mimari-ve-teknik-kapsam"><strong>Mimari</strong></a> •
+  <a href="#dogrulama-ve-metrikler"><strong>Metrikler</strong></a> •
+  <a href="#kurulum-ve-calistirma"><strong>Kurulum</strong></a> •
+  <a href="#guvenli-kullanim"><strong>Güvenlik</strong></a>
+</p>
+
+</div>
+
+---
+
+<a id="proje-ozeti"></a>
+## Proje Özeti
+
+> [!IMPORTANT]
+> **Yarışma bağlamı:** TEKNOFEST 2026
+> **Depo:** [`bahattinyunus/teknofest-mavi-vatan-defense-research`](https://github.com/bahattinyunus/teknofest-mavi-vatan-defense-research)
+> **Kapsam:** Bu README, teknik hakemin ilk incelemesinde projenin amacı, çalıştırılabilirliği ve doğrulama durumunu hızlıca değerlendirebilmesi için standardize edilmiştir.
+
+﻿# 🇹🇷 MAVİ VATAN: STRATEJİK TEKNOLOJİ VE SAVUNMA ARAŞTIRMALARI MERKEZİ 🇹🇷.
+
+> **Kaynak içerik:** Aşağıdaki özgün dokümantasyon, proje ayrıntılarının asıl kaynağıdır. Bu üst bölüm yalnızca ortak TEKNOFEST sunum standardını sağlar; proje metrikleri ve iddiaları mevcut içerikteki kanıtlarla birlikte değerlendirilmelidir.
+
+<a id="mimari-ve-teknik-kapsam"></a>
+## Mimari ve Teknik Kapsam
+
+Bu depodaki modüller, çalışma akışları ve sistem sınırları için aşağıdaki özgün README bölümlerine bakın. Yeni teknik iddialar eklenmemiş; proje sahibinin mevcut dokümantasyonu korunmuştur.
+
+```mermaid
+flowchart LR
+    A[Veri / Sensör / Girdi] --> B[İşleme ve Karar Katmanı]
+    B --> C[Çıktı / Kontrol / Görselleştirme]
+    C --> D[Loglama ve Doğrulama]
+    D -. geri besleme .-> B
+    classDef input fill:#0B192C,stroke:#06B6D4,color:#F8FAFC
+    classDef core fill:#1E293B,stroke:#E30A17,color:#F8FAFC
+    classDef output fill:#0F172A,stroke:#10B981,color:#F8FAFC
+    class A input
+    class B core
+    class C,D output
+```
+
+<a id="dogrulama-ve-metrikler"></a>
+## Doğrulama ve Metrikler
+
+> [!NOTE]
+> Metrik değerleri, test koşulları veya saha sonuçları bu otomatik üst bölümde uydurulmamıştır. Projeye özgü ölçümler aşağıdaki özgün dokümantasyonda mevcutsa oradan alınmalıdır; yoksa gerçek test sonuçlarıyla güncellenmelidir.
+
+| Kontrol alanı | Beklenen kanıt | Durum |
+| :--- | :--- | :---: |
+| Kurulum | Bağımlılıklar ve çalıştırma komutu | README aşağıda |
+| Test / simülasyon | Tekrarlanabilir test veya demo adımı | Projeye göre |
+| Performans | Donanım, veri seti ve ölçüm yöntemiyle birlikte metrik | Projeye göre |
+| Güvenilirlik | Hata senaryosu, log ve geri kazanım davranışı | Projeye göre |
+
+<a id="kurulum-ve-calistirma"></a>
+## Kurulum ve Çalıştırma
+
+Projenin gerçek kurulum, kullanım ve test komutları özgün README içeriğinde aşağıda korunmuştur. Donanım veya hareketli aktüatör içeren projelerde ilk denemeleri simülasyon, kuru çalışma veya güvenli test düzeneğinde yapın.
+
+<a id="guvenli-kullanim"></a>
+## Güvenli Kullanım
+
+> [!WARNING]
+> Uçuş, roket, sualtı, otonom araç, yüksek gerilim, tıbbi veya siber güvenlik bağlamındaki bileşenleri yalnızca yetkili ekip, uygun test ortamı ve ilgili mevzuata uygun prosedürlerle çalıştırın. Gerçek sistemde denemeden önce simülasyon/kuru çalışma ve geri dönüş planı kullanın.
+
+---
+
 <!-- TEKNOFEST-REPOSITORY-NAME:START -->
 > **Canonical repository:** `teknofest-mavi-vatan`
 <!-- TEKNOFEST-REPOSITORY-NAME:END -->
@@ -60,14 +150,14 @@ graph TD
     A[📡 TESPİT <br> (Discovery & Intelligence)] -->|Veri Toplama| B[⚙️ ANALİZ <br> (Analysis & Processing)]
     B -->|Stratejik Filtreleme| C[🧠 SENTEZ <br> (Synthesis & Architecture)]
     C -->|Simülasyon & Doğrulama| D[📝 DOKÜMANTASYON <br> (Publication & Deployment)]
-    
+
     subgraph "MİLLİ TEKNOLOJİ HAMLESİ"
     A
     B
     C
     D
     end
-    
+
     style A fill:#1a1a1a,stroke:#e74c3c,stroke-width:2px,color:#fff
     style B fill:#1a1a1a,stroke:#3498db,stroke-width:2px,color:#fff
     style C fill:#1a1a1a,stroke:#f1c40f,stroke-width:2px,color:#fff
